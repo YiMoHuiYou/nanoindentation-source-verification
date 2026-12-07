@@ -1,0 +1,8 @@
+condition,scope,source_status,low_count,eligible_count,mean_pct_exact,mean_pct_2dp,shift_exact,shift_display
+Reference (all hardness),13 specimens (Sample),Reference baseline,1103,5420,18.446943,18.45,0.000000,—
+Pooled rows (unweighted),All holdout rows,Archival sampling imbalance,1103,5420,20.350554,20.35,+1.903610,+1.90 pp
+Image-linked subset,13 specimens (Sample),Archival missing pre-image,1076,5281,18.567634,18.57,+0.120691,+0.12 pp
+Specimen EP3077A linked,Within EP3077A (vs. 112 / 481),Archival missing pre-image,85,342,24.853801,24.85,+1.568978,+1.57 pp
+Key substitution 1,16 groups (Phase 1 / Phase Name),Counterfactual grouping key,1103,5420,20.457224,20.46,+2.010281,+2.01 pp
+Key substitution 2,37 groups (local Phase Name),Counterfactual grouping key,872,4071,20.813308,20.81,+2.366364,+2.37 pp
+Scale substitution,Hv column (< 3.7912 cutoff),Counterfactual unit mismatch,2,5420,0.036900,0.04,-1101,-1101 sites

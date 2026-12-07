@@ -1,0 +1,93 @@
+{
+  "vsib": [
+    {
+      "alloy": "V-5Si-9B",
+      "crop_pixels": "27x27",
+      "join": "numeric ID",
+      "rows": 1046,
+      "matching_IDs": 1046,
+      "distinct_pixel_arrays": 868,
+      "min_fold_train_rows": 636,
+      "max_fold_train_rows": 821,
+      "spearman_rho": "-0.79363019",
+      "ols_mae_GPa": "3.23987332",
+      "median_baseline_mae_GPa": "5.54521086"
+    },
+    {
+      "alloy": "V-5Si-9B",
+      "crop_pixels": "27x27",
+      "join": "filename order",
+      "rows": 1046,
+      "matching_IDs": 11,
+      "distinct_pixel_arrays": 868,
+      "min_fold_train_rows": 636,
+      "max_fold_train_rows": 821,
+      "spearman_rho": "-0.12221765",
+      "ols_mae_GPa": "5.41897371",
+      "median_baseline_mae_GPa": "5.54521086"
+    },
+    {
+      "alloy": "V-8Si-6.5B",
+      "crop_pixels": "34x34",
+      "join": "numeric ID",
+      "rows": 1058,
+      "matching_IDs": 1058,
+      "distinct_pixel_arrays": 1047,
+      "min_fold_train_rows": 834,
+      "max_fold_train_rows": 845,
+      "spearman_rho": "-0.42520659",
+      "ols_mae_GPa": "3.86542722",
+      "median_baseline_mae_GPa": "4.55794169"
+    },
+    {
+      "alloy": "V-8Si-6.5B",
+      "crop_pixels": "34x34",
+      "join": "filename order",
+      "rows": 1058,
+      "matching_IDs": 11,
+      "distinct_pixel_arrays": 1047,
+      "min_fold_train_rows": 834,
+      "max_fold_train_rows": 845,
+      "spearman_rho": "0.00463013",
+      "ols_mae_GPa": "4.50422647",
+      "median_baseline_mae_GPa": "4.55794169"
+    }
+  ],
+  "steel": {
+    "source_rows": 788,
+    "finite_rows": 782,
+    "block_counts": {
+      "E212": 238,
+      "E426": 241,
+      "E841": 303
+    },
+    "pooled_mean_GPa": 5.990774850446291,
+    "equal_block_mean_GPa": 5.718560675206329
+  },
+  "mpea": {
+    "raw_rows": 7385,
+    "screened_out": {
+      "missing_or_nonfinite": 26,
+      "zero": 6,
+      "negative": 1
+    },
+    "development_rows": 1932,
+    "development_q20_GPa": 3.7912,
+    "holdout_rows": 5420,
+    "phase_name_dropped_rows": 1349,
+    "phase_name_mixed_specimen_rows": 530,
+    "hv_true_low_retained": 2,
+    "ep3088c_duplicate_tuples": 140,
+    "ep3088c_differing_local_labels": 136,
+    "ep3088c_dedup_equal_specimen_pct": 18.521048,
+    "thumbs_db_figshare_id": 46787827,
+    "thumbs_db_md5": "4157214fc68e5aaf962c365b56522669",
+    "thumbs_256x182_streams_found": 2,
+    "thumbs_pre_key_verified_folders": 7,
+    "thumbs_pre_key_min_corr": 0.971,
+    "thumbs_pre_key_max_corr": 0.9907,
+    "thumbs_ep3077a_post_corr": 0.976
+  },
+  "granite_total_indents": 595,
+  "granite_max_abs_diff_pi_3p14_GPa": 1.363755331e-06
+}

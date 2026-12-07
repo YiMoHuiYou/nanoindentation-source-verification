@@ -1,0 +1,5 @@
+alloy,crop_pixels,join,rows,matching_IDs,distinct_pixel_arrays,min_fold_train_rows,max_fold_train_rows,spearman_rho,ols_mae_GPa,median_baseline_mae_GPa
+V-5Si-9B,27x27,numeric ID,1046,1046,868,636,821,-0.79363019,3.23987332,5.54521086
+V-5Si-9B,27x27,filename order,1046,11,868,636,821,-0.12221765,5.41897371,5.54521086
+V-8Si-6.5B,34x34,numeric ID,1058,1058,1047,834,845,-0.42520659,3.86542722,4.55794169
+V-8Si-6.5B,34x34,filename order,1058,11,1047,834,845,0.00463013,4.50422647,4.55794169

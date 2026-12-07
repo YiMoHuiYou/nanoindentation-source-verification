@@ -1,0 +1,7 @@
+workbook,sheet,indents,header_row,col_C_header,legend_mentions_Youngs_modulus,min_ratio_exact_pi,max_ratio_exact_pi,max_abs_diff_pi_3p14_GPa,sha256
+Berkovich_biotite.xlsx,Sheet1,100,5,Er(GPa),1,1.00025356,1.00025359,7.725493276e-07,549db7a3e699577fa187932eade8b52cb9fda820983093e9330d8e2fb484224d
+Berkovich_feldspar.xlsx,Sheet1,97,4,Er(GPa),1,1.00025356,1.00025359,1.204111186e-06,aa04159ade8ce0076c9d46ecd485cdac88ae2a6d44548d2541d7b130d2318306
+Berkovich_quartz.xlsx,Sheet1,99,5,Er(GPa),1,1.00025356,1.00025359,1.363755331e-06,8f7f35edd7e00936870277243f8b4bb8bb7aa09e3b49f7ec8be1c00d056c5b8d
+Cube corner_biotite.xlsx,Sheet1,100,5,Er(GPa),1,1.00025355,1.00025359,7.380939806e-07,2f3e1c8f54f76dee01927b822d3192a9affba9eef3bc03f47f8ec236b5a764ea
+Cube corner_feldspar.xlsx,Sheet1,100,4,Er(GPa),1,1.00025356,1.00025359,1.042017544e-06,2a89dd385eddb3bb0f7cd61835f80fea9e5b65e04ab263a2507797498be69fbe
+Cube corner_quartz.xlsx,Sheet1,99,5,Er(GPa),1,1.00025356,1.00025360,1.205096069e-06,2b8e94bb6c31d327dc6837daf68cf7bc1ca43e33e1a3a10374b5ad0055e1b421
